@@ -37,7 +37,7 @@ My vision is striving to build
 # 🔥 News
 
 - *2026.12*: &nbsp;🎉   We're introducing [LingX-Live-1](https://lingx.cn/live.html), our native full-duplex interaction model, outperforming GPT-Live on the AA leaderboard!
-- *2026.11*: &nbsp;🎉  [CodeWeave](https://openreview.net/forum?id=f1ljebUapW&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DAAAI.org%2F2027%2FConference%2FAuthors%23your-submissions))  accepted by AAAI 2027. 2026.id=dx2kKJoPQl&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DNeurIPS.cc%2F2026%2FConference%2FAuthors%23your-submissions)#discussion) accepted by NeurIPS 2026.
+- *2026.11*: &nbsp;🎉  [CodeWeave](https://openreview.net/forum?id=f1ljebUapW&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DAAAI.org%2F2027%2FConference%2FAuthors%23your-submissions))  accepted by AAAI 2027. 
 - *2026.09*: &nbsp;🎉  [StepSTEM](https://arxiv.org/abs/2604.19697) , [RotMoLE](https://arxiv.org/abs/2605.25565) , [TARP](https://openreview.net/forum?id=dx2kKJoPQl&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DNeurIPS.cc%2F2026%2FConference%2FAuthors%23your-submissions)#discussion) accepted by NeurIPS 2026.
 - *2026.08*: &nbsp;🎉  [C-Flat++](https://arxiv.org/pdf/2508.18860?) (extended version of [C-Flat-NeurIPS](https://proceedings.neurips.cc/paper_files/paper/2024/file/0e705ac30e573d1526f81a0fd071a151-Paper-Conference.pdf)) accepted by IJCV.
 - *2026.08*: &nbsp;🎉  We release a survey [Continual Learning in Transition](https://arxiv.org/abs/2608.06216) to reshape the scope of CL.
